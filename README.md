@@ -5,6 +5,14 @@
 ## Overview
 This project analyzes 55 years of macroeconomic expansion in the United Arab Emirates—from the formation of the Union in 1971 (~$1.2B nominal GDP) to projected Year 55 benchmarks in 2026 (~$575.0B+ nominal GDP)—using Python (`pandas`, `numpy`, `scipy`, and `matplotlib`).
 
+## Visual Highlights
+
+### UAE Nominal GDP Trajectory (1971–2026)
+![55 Years of Non-Linear Growth: UAE Economic Trajectory (1971–2026)](55_UAE_Data_Story.png)
+
+### Executive Summary
+![UAE 55-Year Economic Trajectory Executive Summary](UAE_55_Executive_Summary.png)
+
 ## Key Findings
 - **Cumulative Expansion:** **479.2x** growth from $1.2B (1971) to a projected $575.0B+ (2026)
 - **Long-Term CAGR:** **11.88%** annualized Compound Annual Growth Rate across the 55-year window
