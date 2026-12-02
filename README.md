@@ -3,7 +3,7 @@
 **Eid Al Etihad 55 Macroeconomic & Data Storytelling Project | NG Advisory Co.**
 
 ## Overview
-This project analyzes 55 years of macroeconomic expansion in the United Arab Emirates—from the formation of the Union in 1971 (~\$1.2B nominal GDP) to projected Year 55 benchmarks in 2026 (~\$575.0B+ nominal GDP)—using Python (`pandas`, `numpy`, `scipy`, and `matplotlib`).
+This project analyzes 55 years of macroeconomic expansion in the United Arab Emirates—from the formation of the Union in 1971 (approximately USD 1.2B nominal GDP) to projected Year 55 benchmarks in 2026 (approximately USD 575.0B+ nominal GDP)—using Python (`pandas`, `numpy`, `scipy`, and `matplotlib`).
 
 ## Visual Highlights
 
@@ -14,7 +14,7 @@ This project analyzes 55 years of macroeconomic expansion in the United Arab Emi
 ![UAE 55-Year Economic Trajectory Executive Summary](UAE_55_Executive_Summary.png)
 
 ## Key Findings
-- **Cumulative Expansion:** **479.2x** growth from \$1.2B (1971) to a projected \$575.0B+ (2026)
+- **Cumulative Expansion:** **479.2x** growth from USD 1.2B (1971) to a projected USD 575.0B+ (2026)
 - **Long-Term CAGR:** **11.88%** annualized Compound Annual Growth Rate across the 55-year window
 - **Fastest Growth Window:** **49.06%** CAGR during the 1971–1980 union and foundational infrastructure phase
 - **Structural Evolution:** Progression from foundational infrastructure and global trade hubs to deep-tech and AI leadership (2017 Minister of AI, 2021 Hope Mars Probe)
